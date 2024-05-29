@@ -1,5 +1,6 @@
 Данный раздел в значительной степени базирутеся на книге https://twirl.github.io/The-API-Book/API.ru.html[The API].
-# Коды ошибок
+
+= Коды ошибок
 
 см. так же https://twirl.github.io/The-API-Book/API.ru.html#http-api-errors[соответствующий раздел книги]
 
