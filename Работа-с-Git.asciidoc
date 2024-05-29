@@ -1,3 +1,7 @@
+:toc:
+:toc-title: Содержание
+
+
 ### Именование веток
 
 Имена веток формируются по шаблону <issue-code>/<short-descr> - например qg-81/create-client.
