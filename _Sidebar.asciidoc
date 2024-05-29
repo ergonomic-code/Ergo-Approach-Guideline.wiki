@@ -6,4 +6,4 @@
 . TDD (TBD)
 . Дизайн HTTP API (WIP)
 .. Ошибки
-. Работа с Git
+. https://github.com/ergonomic-code/Ergo-Approach-Guideline/wiki/Работа-c-Git[Работа с Git]
