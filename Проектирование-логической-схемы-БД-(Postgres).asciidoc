@@ -1,3 +1,6 @@
+:toc:
+:toc-title: Содержание
+
 === Храните время с таймзоной в двух колонках - TIMESTAMPTZ + INTERVAL/VARCHAR
 
 Postgres не умеет хранить даты с таймзонами.
