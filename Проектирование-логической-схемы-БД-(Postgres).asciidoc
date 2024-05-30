@@ -1,6 +1,4 @@
-= Проектирование логической схемы БД (Postgres)
-
-== Храните время с таймзоной в двух колонках - TIMESTAMPTZ + INTERVAL/VARCHAR
+=== Храните время с таймзоной в двух колонках - TIMESTAMPTZ + INTERVAL/VARCHAR
 
 Postgres не умеет хранить даты с таймзонами.
 TIMESTAMP WITH TIMEZONE - это (маленькая) ложь и правильно он называется TIMESTAMP IN UTC TIMEZONE.
