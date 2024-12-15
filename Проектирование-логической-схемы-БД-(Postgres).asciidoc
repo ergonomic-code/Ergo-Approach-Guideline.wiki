@@ -1,1 +1,1 @@
-Вики переехала https://ergonomic-code.github.io/ergo-wiki/docs/docs/patterns/rdbms/stateless-objects-migrations/[сюда].
+Вики переехала https://ergonomic-code.github.io/ergo-wiki/docs/patterns/rdbms/stateless-objects-migrations/[сюда].
