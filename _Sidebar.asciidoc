@@ -1,8 +1,0 @@
-. Хранение данных в РСУБД (WIP)
-.. https://github.com/ergonomic-code/Ergo-Approach-Guideline/wiki/Проектирование-логической-схемы-БД-(Postgres)[Проектирование логической схемы БД (PostgreSQL)] (WIP)
-.. https://github.com/ergonomic-code/Ergo-Approach-Guideline/wiki/Миграция-схемы-БД-(Flyway)[Миграция схемы БД (Flyway)] (WIP)
-.. https://github.com/ergonomic-code/Ergo-Approach-Guideline/wiki/SQL[SQL] (WIP)
-. Дизайн приложения (TBD)
-. TDD (TBD)
-. https://github.com/ergonomic-code/Ergo-Approach-Guideline/wiki/Проектирование-HTTP-API[Проектирование HTTP API] (WIP)
-. https://github.com/ergonomic-code/Ergo-Approach-Guideline/wiki/Работа-с-Git[Работа с Git]
